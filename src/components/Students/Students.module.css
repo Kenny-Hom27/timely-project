@@ -1,0 +1,82 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.percent {
+  font-weight: 600;
+  color: #666;
+  text-decoration: underline;
+}
+
+.label {
+  font-weight: bold;
+}
+
+.table {
+  width: 100%;
+  margin-top: 16px;
+  border-collapse: collapse;
+}
+
+.th,
+.td {
+  text-align: left;
+  padding: 10px;
+  border: 1px solid #ddd;
+}
+
+.table th:nth-child(1),
+.table td:nth-child(1) {
+  width: 260px;
+}
+
+.table th:nth-child(2),
+.table td:nth-child(2) {
+  width: 140px;
+}
+
+.table th:nth-child(3),
+.table td:nth-child(3) {
+  width: 380px;
+}
+
+.table th:nth-child(4),
+.table td:nth-child(4) {
+  width: 180px;
+}
+
+.statusUnder {
+  color: orange;
+}
+
+.statusFilled {
+  color: green;
+}
+
+.statusOver {
+  color: blue;
+}
+
+.flags {
+  font-size: 12px;
+  color: #555;
+}
+
+.flags span {
+  border: 1px solid #555;
+  border-radius: 5px;
+  background: yellow;
+  padding: 5px;
+  margin: 0 5px;
+}
+
+.noRows {
+  padding: 12px;
+  color: #555;
+  text-align: center;
+  width: 100%;
+}
